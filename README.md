@@ -10,7 +10,7 @@ O projeto permite cadastrar, consultar, atualizar e excluir funcionários e seto
 - Spring Boot
 - Spring Data JPA
 - Hibernate
-- MariaDB
+- Mysql
 - Maven
 - Bean Validation
 - Swagger / OpenAPI
